@@ -1,0 +1,1 @@
+Copy spacegrunts.dat from your own GOG installation of Space Grunts (version 1.7.5) into this folder.

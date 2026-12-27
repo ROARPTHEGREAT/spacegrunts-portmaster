@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "name": "spacegrunts.zip",
+  "items": [
+    "Space Grunts.sh",
+    "spacegrunts"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Space Grunts",
+    "porter": [],
+    "desc": "Space Grunts is a fast-paced, turn-based roguelike with an arcade look. Explore a moonbase, blast aliens and robots, and find out what caused the distress signal.",
+    "desc_md": null,
+    "inst": "Buy Space Grunts on GOG and install it on a PC, then copy spacegrunts.dat from the game folder into ports/spacegrunts/gamedata.",
+    "inst_md": null,
+    "genres": [
+      "rpg",
+      "action"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [
+      "weston_pkg_0.2.squashfs",
+      "zulu17.54.21-ca-jre17.0.13-linux.squashfs"
+    ],
+    "store": [
+      {
+        "name": "GOG",
+        "gameurl": "https://www.gog.com/en/game/space_grunts",
+        "developerurl": "https://orangepixel.net/"
+      }
+    ],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": ""
+  }
+}

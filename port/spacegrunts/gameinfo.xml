@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Space Grunts.sh</path>
+    <name>Space Grunts</name>
+    <desc>Space Grunts is a fast-paced, turn-based roguelike with an arcade look. Explore a moonbase, blast aliens and robots, and find out what caused the distress signal.</desc>
+    <developer>Orangepixel</developer>
+    <publisher>Orangepixel</publisher>
+    <genre>Role playing games</genre>
+  </game>
+</gameList>
