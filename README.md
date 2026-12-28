@@ -12,7 +12,7 @@ A [PortMaster](https://portmaster.games) port by [ROARPTHEGREAT](https://github.
 
 <a href="https://store.steampowered.com/app/371430/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/371430/header.jpg" alt="Space Grunts banner" width="460"></a>
 
-[**Download**](https://github.com/ROARPTHEGREAT/spacegrunts-portmaster/releases/latest) &nbsp;·&nbsp; [**Install**](#install) &nbsp;·&nbsp; [**Wiki guide**](https://github.com/ROARPTHEGREAT/ROARPTHEGREAT/wiki/Space-Grunts) &nbsp;·&nbsp; [**Report a problem**](https://github.com/ROARPTHEGREAT/spacegrunts-portmaster/issues) &nbsp;·&nbsp; [**More ports**](#more-ports)
+[**Download**](https://github.com/ROARPTHEGREAT/spacegrunts-portmaster/releases/latest) &nbsp;·&nbsp; [**Install**](#install) &nbsp;·&nbsp; [**Wiki**](https://github.com/ROARPTHEGREAT/spacegrunts-portmaster/wiki) &nbsp;·&nbsp; [**Report a problem**](https://github.com/ROARPTHEGREAT/spacegrunts-portmaster/issues) &nbsp;·&nbsp; [**More ports**](#more-ports)
 
 </div>
 
